@@ -1,0 +1,742 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>ARQ722 | Servicios</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- FUENTES -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      scroll-behavior:smooth;
+    }
+
+    body{
+      font-family:'Inter',sans-serif;
+      background:#0F1720;
+      color:#F5F5F5;
+      overflow-x:hidden;
+      letter-spacing:0.3px;
+    }
+
+    h1,h2,h3{
+      font-family:'Playfair Display',serif;
+    }
+
+    @keyframes fadeInUp{
+
+      from{
+        opacity:0;
+        transform:translateY(40px);
+      }
+
+      to{
+        opacity:1;
+        transform:translateY(0);
+      }
+
+    }
+
+    .animate-fadeInUp{
+      animation:fadeInUp 1.2s ease forwards;
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="fixed top-0 left-0 w-full z-50 bg-[#07111F]/90 backdrop-blur-md border-b border-white/5">
+
+  <div class="max-w-[1600px] mx-auto px-6 md:px-12">
+
+    <div class="flex items-center justify-between h-[90px]">
+
+      <!-- LOGO -->
+
+      <a href="index.html" class="flex items-center gap-4">
+
+        <img
+          src="assets/images/logo.png"
+          alt="ARQ722"
+          class="h-14 w-auto"
+        >
+
+        <span class="text-white tracking-[6px] text-xl hidden sm:block">
+          ARQ722
+        </span>
+
+      </a>
+
+      <!-- MENU DESKTOP -->
+
+      <nav class="hidden md:flex items-center gap-14">
+
+        <a href="index.html"
+          class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition duration-500">
+          Inicio
+        </a>
+
+        <a href="proyectos.html"
+          class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition duration-500">
+          Proyectos
+        </a>
+
+        <a href="servicios.html"
+          class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition duration-500">
+          Servicios
+        </a>
+
+        <a href="contacto.html"
+          class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition duration-500">
+          Contacto
+        </a>
+
+      </nav>
+
+      <!-- BOTON MOBILE -->
+
+      <button
+        id="menuBtn"
+        class="md:hidden text-white text-3xl"
+      >
+        ☰
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- MENU MOBILE -->
+
+  <div
+    id="mobileMenu"
+    class="hidden md:hidden bg-[#07111F] border-t border-white/10"
+  >
+
+    <div class="flex flex-col px-8 py-8 gap-6">
+
+      <a href="index.html"
+        class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition">
+        Inicio
+      </a>
+
+      <a href="proyectos.html"
+        class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition">
+        Proyectos
+      </a>
+
+      <a href="servicios.html"
+        class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition">
+        Servicios
+      </a>
+
+      <a href="contacto.html"
+        class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition">
+        Contacto
+      </a>
+
+    </div>
+
+  </div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="pt-40 pb-16 px-6">
+
+  <div class="max-w-7xl mx-auto">
+
+    <!-- MIGA DE PAN -->
+
+    <div class="text-sm tracking-[3px] uppercase text-white/40 mb-10">
+
+      <a href="index.html" class="hover:text-[#B59B7A] transition duration-500">
+        Inicio
+      </a>
+
+      <span class="mx-2">/</span>
+
+      <span class="text-[#B59B7A]">
+        Servicios
+      </span>
+
+    </div>
+
+    <!-- TITULO -->
+
+    <h1 class="text-6xl md:text-7xl uppercase tracking-[8px]">
+
+      Servicios
+
+    </h1>
+
+  </div>
+
+</section>
+
+<!-- SERVICIOS -->
+
+<section class="pb-20 px-6 max-w-7xl mx-auto">
+
+  <!-- SERVICIO 1 -->
+
+  <div id="diseno-arquitectonico" class="grid md:grid-cols-2 gap-20 items-center mb-40 scroll-mt-32">
+
+    <div class="overflow-hidden group">
+
+      <img
+        src="assets/images/arquitectura.png"
+        class="w-full h-[700px] object-cover transition duration-[2000ms] group-hover:scale-105"
+      >
+
+    </div>
+
+    <div>
+
+      <div class="text-sm tracking-[3px] uppercase text-white/40 mb-8">
+
+        <a href="index.html" class="hover:text-[#B59B7A] transition">
+          Inicio
+        </a>
+
+        <span class="mx-2">/</span>
+
+        <a href="servicios.html" class="hover:text-[#B59B7A] transition">
+          Servicios
+        </a>
+
+        <span class="mx-2">/</span>
+
+        <span class="text-[#B59B7A]">
+          Diseño Arquitectónico
+        </span>
+
+      </div>
+
+      <p class="uppercase tracking-[4px] text-[#B59B7A] text-sm mb-6">
+        Arquitectura
+      </p>
+
+      <h2 class="text-5xl mb-8 leading-tight">
+        Diseño Arquitectónico
+      </h2>
+
+      <p class="text-white/70 leading-[2.2] text-[20px] text-justify mb-10">
+
+        Desarrollamos propuestas arquitectónicas integrales enfocadas en funcionalidad,
+        composición espacial y calidad estética. Cada proyecto se diseña considerando
+        iluminación natural, ventilación, materialidad, proporciones y relación con el entorno,
+        permitiendo crear espacios coherentes, eficientes y visualmente atemporales.
+        Nuestro proceso combina análisis técnico, sensibilidad conceptual y precisión
+        constructiva para transformar ideas en arquitectura sólida y bien resuelta.
+
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- SERVICIO 2 -->
+
+  <div id="visualizacion-3d" class="grid md:grid-cols-2 gap-20 items-center mb-40 scroll-mt-32">
+
+    <div class="md:order-1 order-2">
+
+      <div class="text-sm tracking-[3px] uppercase text-white/40 mb-8">
+
+        <a href="index.html" class="hover:text-[#B59B7A] transition">
+          Inicio
+        </a>
+
+        <span class="mx-2">/</span>
+
+        <a href="servicios.html" class="hover:text-[#B59B7A] transition">
+          Servicios
+        </a>
+
+        <span class="mx-2">/</span>
+
+        <span class="text-[#B59B7A]">
+          Visualización 3D
+        </span>
+
+      </div>
+
+      <p class="uppercase tracking-[4px] text-[#B59B7A] text-sm mb-6">
+        Tecnología
+      </p>
+
+      <h2 class="text-5xl mb-8 leading-tight">
+        Visualización 3D
+      </h2>
+
+      <p class="text-white/70 leading-[2.2] text-[20px] text-justify mb-10">
+
+        Creamos visualizaciones arquitectónicas de alta calidad que permiten interpretar
+        el proyecto antes de su construcción. A través de modelado tridimensional,
+        composición visual, iluminación y texturización realista, desarrollamos imágenes
+        capaces de comunicar espacialidad, atmósfera y materialidad con precisión.
+        Estas herramientas facilitan la toma de decisiones y ofrecen una lectura clara,
+        técnica y emocional de cada propuesta arquitectónica.
+
+      </p>
+
+    </div>
+
+    <div class="overflow-hidden group md:order-2 order-1">
+
+      <img
+        src="assets/images/3d.png"
+        class="w-full h-[700px] object-cover transition duration-[2000ms] group-hover:scale-105"
+      >
+
+    </div>
+
+  </div>
+
+  <!-- SERVICIO 3 -->
+
+  <div id="remodelacion" class="grid md:grid-cols-2 gap-20 items-center mb-40 scroll-mt-32">
+
+    <div class="overflow-hidden group">
+
+      <img
+        src="assets/images/interiores.png"
+        class="w-full h-[700px] object-cover transition duration-[2000ms] group-hover:scale-105"
+      >
+
+    </div>
+
+    <div>
+
+      <div class="text-sm tracking-[3px] uppercase text-white/40 mb-8">
+
+        <a href="index.html" class="hover:text-[#B59B7A] transition">
+          Inicio
+        </a>
+
+        <span class="mx-2">/</span>
+
+        <a href="servicios.html" class="hover:text-[#B59B7A] transition">
+          Servicios
+        </a>
+
+        <span class="mx-2">/</span>
+
+        <span class="text-[#B59B7A]">
+          Remodelación
+        </span>
+
+      </div>
+
+      <p class="uppercase tracking-[4px] text-[#B59B7A] text-sm mb-6">
+        Interiorismo
+      </p>
+
+      <h2 class="text-5xl mb-8 leading-tight">
+        Remodelación
+      </h2>
+
+      <p class="text-white/70 leading-[2.2] text-[20px] text-justify mb-10">
+
+        Intervenimos espacios existentes mediante procesos de remodelación enfocados
+        en optimizar funcionalidad, circulación, iluminación y lenguaje arquitectónico.
+        Cada propuesta busca conservar la esencia del lugar mientras incorpora soluciones
+        contemporáneas que mejoran confort, estética y aprovechamiento espacial.
+        Trabajamos desde una visión integral que combina diseño interior, detalle técnico
+        y coherencia material para generar espacios renovados y duraderos.
+
+      </p>
+
+    </div>
+
+  </div>
+
+  <!-- SERVICIO 4 -->
+
+  <div id="direccion-de-obra" class="grid md:grid-cols-2 gap-20 items-center mb-40 scroll-mt-32">
+
+    <div class="md:order-1 order-2">
+
+      <div class="text-sm tracking-[3px] uppercase text-white/40 mb-8">
+
+        <a href="index.html" class="hover:text-[#B59B7A] transition">
+          Inicio
+        </a>
+
+        <span class="mx-2">/</span>
+
+        <a href="servicios.html" class="hover:text-[#B59B7A] transition">
+          Servicios
+        </a>
+
+        <span class="mx-2">/</span>
+
+        <span class="text-[#B59B7A]">
+          Dirección de Obra
+        </span>
+
+      </div>
+
+      <p class="uppercase tracking-[4px] text-[#B59B7A] text-sm mb-6">
+        Construcción
+      </p>
+
+      <h2 class="text-5xl mb-8 leading-tight">
+        Dirección de Obra
+      </h2>
+
+      <p class="text-white/70 leading-[2.2] text-[20px] text-justify mb-10">
+
+        Supervisamos y coordinamos cada etapa del proceso constructivo garantizando
+        control técnico, calidad de ejecución y fidelidad al diseño arquitectónico.
+        Nuestro acompañamiento incluye seguimiento de obra, revisión de acabados,
+        control de materiales y verificación de procesos constructivos, asegurando
+        que cada decisión se ejecute con precisión, eficiencia y altos estándares
+        de calidad arquitectónica.
+
+      </p>
+
+    </div>
+
+    <div class="overflow-hidden group md:order-2 order-1">
+
+      <img
+        src="assets/images/planos.png"
+        class="w-full h-[700px] object-cover transition duration-[2000ms] group-hover:scale-105"
+      >
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SERVICIO 5 -->
+
+  <div id="obra-civil" class="grid md:grid-cols-2 gap-20 items-center mb-24">
+
+    <!-- IMAGEN -->
+
+    <div class="overflow-hidden group">
+
+      <img
+        src="assets/images/direccion.png"
+        class="w-full h-[700px] object-cover transition duration-[2000ms] group-hover:scale-105"
+      >
+
+    </div>
+
+    <!-- INFO -->
+
+    <div>
+
+      <p class="uppercase tracking-[4px] text-[#B59B7A] text-sm mb-6">
+        Ingeniería
+      </p>
+
+      <h2 class="text-5xl mb-8 leading-tight">
+        Obra Civil
+      </h2>
+
+      <p class="text-white/70 leading-relaxed text-lg mb-10">
+
+         Ejecutamos proyectos de obra civil bajo criterios técnicos, estructurales
+  y constructivos de alta calidad, garantizando procesos eficientes,
+  seguros y correctamente planificados. Nuestro enfoque integra coordinación
+  técnica, supervisión de ejecución, control de materiales y cumplimiento
+  normativo, permitiendo desarrollar obras sólidas, funcionales y duraderas.
+  Trabajamos cada proyecto con precisión constructiva y atención al detalle,
+  asegurando resultados coherentes con la propuesta arquitectónica y las
+  necesidades específicas de cada cliente.
+
+    </div>
+
+  </div>
+
+  <!-- SERVICIO 6 -->
+
+  <div id="gestion-urbanistica" class="grid md:grid-cols-2 gap-20 items-center mb-24">
+
+    <!-- INFO -->
+
+    <div class="md:order-1 order-2">
+
+      <p class="uppercase tracking-[4px] text-[#B59B7A] text-sm mb-6">
+        Urbanismo
+      </p>
+
+      <h2 class="text-5xl mb-8 leading-tight">
+        Gestión Urbanística
+      </h2>
+
+      <p class="text-white/70 leading-relaxed text-lg mb-10">
+
+<p class="text-white/70 leading-[2.2] text-[20px] text-justify mb-10">
+
+  Gestionamos procesos urbanísticos, licencias y trámites técnicos
+  necesarios para el desarrollo adecuado de cada proyecto arquitectónico.
+  Nuestro acompañamiento incluye análisis normativo, revisión de viabilidad,
+  coordinación documental y seguimiento ante entidades competentes,
+  garantizando procesos organizados, eficientes y alineados con la normativa vigente.
+  Trabajamos con criterio técnico y conocimiento urbano para brindar seguridad,
+  respaldo y tranquilidad durante cada etapa del proyecto.
+
+</p>
+      </p>
+
+    </div>
+
+    <!-- IMAGEN -->
+
+    <div class="overflow-hidden group md:order-2 order-1">
+
+      <img
+        src="assets/images/gestion.png"
+        class="w-full h-[700px] object-cover transition duration-[2000ms] group-hover:scale-105"
+      >
+
+    </div>
+
+  </div>
+
+  <!-- SERVICIO 7 -->
+
+  <div id="disenos-estructurales" class="grid md:grid-cols-2 gap-20 items-center">
+
+    <!-- IMAGEN -->
+
+    <div class="overflow-hidden group">
+
+      <img
+        src="assets/images/estructuras.png"
+        class="w-full h-[700px] object-cover transition duration-[2000ms] group-hover:scale-105"
+      >
+
+    </div>
+
+    <!-- INFO -->
+
+    <div>
+
+      <p class="uppercase tracking-[4px] text-[#B59B7A] text-sm mb-6">
+        Estructuras
+      </p>
+
+      <h2 class="text-5xl mb-8 leading-tight">
+        Diseños Estructurales
+      </h2>
+
+      <p class="text-white/70 leading-[2.2] text-[20px] text-justify mb-10">
+
+  Desarrollamos diseños estructurales orientados a garantizar estabilidad,
+  seguridad y eficiencia constructiva en cada proyecto arquitectónico.
+  Nuestro enfoque combina análisis técnico, optimización de recursos
+  y criterios normativos para crear estructuras sólidas, funcionales y duraderas.
+  Cada solución se plantea considerando comportamiento estructural,
+  viabilidad constructiva y proyección a largo plazo, permitiendo integrar
+  ingeniería y arquitectura de manera coherente, precisa y equilibrada.
+
+</p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="py-20 border-t border-white/10 text-center bg-[#09111D]">
+
+  <!-- LOGO -->
+
+  <div class="flex flex-col items-center mb-10">
+
+    <img
+      src="assets/images/logo-bird.png"
+      class="h-24 object-contain mb-4"
+      alt="ARQ722"
+    >
+
+    <h3
+      class="text-3xl tracking-[8px] text-white uppercase"
+      style="font-family:'Playfair Display', serif;"
+    >
+
+      ARQ722
+
+    </h3>
+
+  </div>
+
+ <!-- REDES -->
+
+<div class="flex justify-center flex-wrap gap-10 mb-10">
+
+  <!-- WHATSAPP -->
+
+  <a
+    href="https://wa.me/573052707206"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="flex items-center gap-3 text-white/60 hover:text-[#B59B7A] transition duration-500 uppercase tracking-[2px] text-sm"
+  >
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         fill="currentColor"
+         viewBox="0 0 24 24"
+         class="w-6 h-6">
+
+      <path d="M20.52 3.48A11.79 11.79 0 0012.07 0C5.49 0 .15 5.34.15 11.92c0 2.1.55 4.15 1.6 5.96L0 24l6.31-1.65a11.92 11.92 0 005.76 1.47h.01c6.58 0 11.92-5.34 11.92-11.92a11.8 11.8 0 00-3.48-8.42z"/>
+
+    </svg>
+
+    WhatsApp
+
+  </a>
+
+  <!-- FACEBOOK -->
+
+  <a
+    href="https://www.facebook.com/arq722/"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="flex items-center gap-3 text-white/60 hover:text-[#B59B7A] transition duration-500 uppercase tracking-[2px] text-sm"
+  >
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         fill="currentColor"
+         viewBox="0 0 24 24"
+         class="w-6 h-6">
+
+      <path d="M22 12A10 10 0 1010.44 21.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.5-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.25c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99A10 10 0 0022 12"/>
+
+    </svg>
+
+    Facebook
+
+  </a>
+
+  <!-- INSTAGRAM -->
+
+  <a
+    href="https://www.instagram.com/arq722.arquitectura/"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="flex items-center gap-3 text-white/60 hover:text-[#B59B7A] transition duration-500 uppercase tracking-[2px] text-sm"
+  >
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         fill="currentColor"
+         viewBox="0 0 24 24"
+         class="w-6 h-6">
+
+      <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 5.5A4.5 4.5 0 1112 16.5 4.5 4.5 0 0112 7.5zm6-.75a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0z"/>
+
+    </svg>
+
+    Instagram
+
+  </a>
+
+  <!-- TIKTOK -->
+
+  <a
+    href="https://www.tiktok.com/@arq722.arquitectura"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="flex items-center gap-3 text-white/60 hover:text-[#B59B7A] transition duration-500 uppercase tracking-[2px] text-sm"
+  >
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         fill="currentColor"
+         viewBox="0 0 24 24"
+         class="w-6 h-6">
+
+      <path d="M19.59 6.69A4.83 4.83 0 0116 5.26V15a5 5 0 11-5-5c.34 0 .67.03 1 .1v2.06a3 3 0 103 2.84V0h2a4.83 4.83 0 004.59 4.69v2z"/>
+
+    </svg>
+
+    TikTok
+
+  </a>
+
+</div>
+
+<!-- COPYRIGHT -->
+
+<p class="text-white/30 tracking-[3px] text-sm uppercase mb-3">
+
+  © 2026 ARQ722 — Arquitectura & Diseño
+
+</p>
+
+<!-- DJLNX -->
+
+<p class="text-white/20 tracking-[3px] text-xs uppercase">
+
+  Developed by
+
+  <span class="text-[#B59B7A]">
+
+    DJLNX Studio
+
+  </span>
+
+</p>
+
+</footer>
+
+<!-- SCRIPT -->
+
+<script>
+
+  const slides = document.querySelectorAll('.slide');
+
+  let index = 0;
+
+  setInterval(() => {
+
+    slides[index].classList.remove('active');
+
+    index = (index + 1) % slides.length;
+
+    slides[index].classList.add('active');
+
+  }, 5000);
+
+</script>
+<script>
+
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  menuBtn.addEventListener('click', () => {
+
+    mobileMenu.classList.toggle('hidden');
+
+  });
+
+</script>
+
+
+</body>
+</html>

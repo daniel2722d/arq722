@@ -1,0 +1,1027 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>ARQ722 | Arquitectura</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- FUENTES -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      scroll-behavior: smooth;
+    }
+
+    body{
+      font-family: 'Inter', sans-serif;
+      background: #0F1720;
+      color: #F5F5F5;
+      overflow-x: hidden;
+      letter-spacing: 0.3px;
+    }
+
+    h1,h2,h3{
+      font-family: 'Playfair Display', serif;
+    }
+
+    section{
+      position: relative;
+    }
+
+    /* SLIDER */
+
+    .slide{
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0;
+      transform: scale(1.1);
+      transition: opacity 2s ease, transform 8s ease;
+    }
+
+    .slide.active{
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    /* ANIMACIONES */
+
+    @keyframes fadeInUp{
+
+      from{
+        opacity:0;
+        transform: translateY(40px);
+      }
+
+      to{
+        opacity:1;
+        transform: translateY(0);
+      }
+
+    }
+
+    .animate-fadeInUp{
+      animation: fadeInUp 1.2s ease forwards;
+    }
+
+    .brand-bird{
+      object-fit: contain;
+    }
+
+  </style>
+
+</head>
+
+<body class="bg-[#0F1720] text-[#F5F5F5]">
+
+<!-- HEADER -->
+
+<header class="fixed top-0 left-0 w-full z-50 bg-[#07111F]/90 backdrop-blur-md border-b border-white/5">
+
+  <div class="max-w-[1600px] mx-auto px-6 md:px-12">
+
+    <div class="flex items-center justify-between h-[90px]">
+
+      <!-- LOGO -->
+
+      <a href="index.html" class="flex items-center gap-4">
+
+        <img
+          src="assets/images/logo.png"
+          alt="ARQ722"
+          class="h-14 w-auto"
+        >
+
+        <span class="text-white tracking-[6px] text-xl hidden sm:block">
+          ARQ722
+        </span>
+
+      </a>
+
+      <!-- MENU DESKTOP -->
+
+      <nav class="hidden md:flex items-center gap-14">
+
+        <a href="index.html"
+          class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition duration-500">
+          Inicio
+        </a>
+
+        <a href="proyectos.html"
+          class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition duration-500">
+          Proyectos
+        </a>
+
+        <a href="servicios.html"
+          class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition duration-500">
+          Servicios
+        </a>
+
+        <a href="contacto.html"
+          class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition duration-500">
+          Contacto
+        </a>
+
+      </nav>
+
+      <!-- BOTON MOBILE -->
+
+      <button
+        id="menuBtn"
+        class="md:hidden text-white text-3xl"
+      >
+        ☰
+      </button>
+
+    </div>
+
+  </div>
+
+  <!-- MENU MOBILE -->
+
+  <div
+    id="mobileMenu"
+    class="hidden md:hidden bg-[#07111F] border-t border-white/10"
+  >
+
+    <div class="flex flex-col px-8 py-8 gap-6">
+
+      <a href="index.html"
+        class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition">
+        Inicio
+      </a>
+
+      <a href="proyectos.html"
+        class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition">
+        Proyectos
+      </a>
+
+      <a href="servicios.html"
+        class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition">
+        Servicios
+      </a>
+
+      <a href="contacto.html"
+        class="text-white/70 hover:text-[#B59B7A] tracking-[3px] uppercase text-sm transition">
+        Contacto
+      </a>
+
+    </div>
+
+  </div>
+
+</header>
+
+<!-- HERO -->
+
+<section class="relative min-h-screen flex items-center justify-center text-center overflow-hidden pt-28 md:pt-32">
+
+  <!-- SLIDER -->
+
+  <div class="absolute inset-0">
+
+    <img src="assets/images/slide1.jpg" class="slide active">
+
+    <img src="assets/images/slide2.jpg" class="slide">
+
+    <img src="assets/images/slide3.jpg" class="slide">
+
+    <!-- OVERLAY -->
+
+    <div class="absolute inset-0 bg-black/60"></div>
+
+  </div>
+
+  <!-- CONTENIDO -->
+
+  <div class="relative z-10 px-6 max-w-6xl py-8">
+<img
+  src="assets/images/logo-bird.png"
+  class="brand-bird mx-auto mb-8 h-20 sm:h-24 md:h-28 lg:h-32 opacity-0 animate-fadeInUp" 
+/>
+
+    <h1 class="text-3xl sm:text-4xl lg:text-6xl font-light leading-tight mb-6 md:mb-8 opacity-0 animate-fadeInUp">
+
+      Diseñamos espacios
+      que se sienten propios.
+
+    </h1>
+
+    <p class="text-white/70 text-base sm:text-lg md:text-xl leading-relaxed max-w-3xl mx-auto mb-10 md:mb-12 opacity-0 animate-fadeInUp">
+
+      Arquitectura de alto nivel nacida del detalle,
+      la sensibilidad y una historia familiar que cree en crear lugares para perdurar.
+
+    </p>
+
+    <a
+      href="#proyectos"
+      class="border border-[#B59B7A] bg-black/30 backdrop-blur-md px-10 py-4 tracking-[3px] uppercase text-sm hover:bg-[#B59B7A] hover:text-black transition duration-700 opacity-0 animate-fadeInUp"
+    >
+      Ver proyectos
+    </a>
+
+  </div>
+
+</section>
+
+<!-- NOSOTROS -->
+
+<!-- NUESTRA EMPRESA -->
+
+<section class="pt-24 pb-20 px-6 md:px-12 bg-[#0B1220] overflow-hidden">
+
+  <!-- TITULO -->
+
+  <div class="text-center mb-20">
+
+    <p class="uppercase tracking-[5px] text-[#B59B7A] text-sm mb-6">
+
+      Nuestra esencia
+
+    </p>
+
+    <h2
+      class="text-5xl md:text-8xl text-white leading-none"
+      style="font-family:'Playfair Display', serif;"
+    >
+
+      Nuestra Empresa
+
+    </h2>
+
+  </div>
+
+  <!-- CONTENIDO -->
+
+  <div class="max-w-[1500px] mx-auto flex flex-col gap-20">
+
+    <!-- BLOQUE 1 -->
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-20 items-center">
+
+      <!-- ELIZABETH -->
+
+      <div class="group relative overflow-hidden">
+
+        <img
+          src="assets/images/elizabeth.png"
+          alt="Elizabeth"
+          class="w-full h-[420px] md:h-[500px] object-cover grayscale transition duration-700 group-hover:scale-105 group-hover:grayscale-0"
+        >
+
+        <!-- OVERLAY -->
+
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+
+        <!-- INFO -->
+
+        <div class="absolute bottom-8 left-8">
+
+          <h3
+            class="text-3xl md:text-4xl text-white mb-2"
+            style="font-family:'Playfair Display', serif;"
+          >
+
+            Elizabeth
+
+          </h3>
+
+          <p class="text-white/60 tracking-[3px] uppercase text-sm">
+
+            Arquitecta
+
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- TEXTO -->
+
+      <div>
+
+        <p class="text-white/70 leading-[2] md:leading-[2.3] text-[18px] md:text-[22px] text-justify">
+
+          ARQ722 nació en 2016 como un sueño familiar:
+          crear arquitectura con carácter, calidez y una
+          atención casi artesanal por cada detalle.
+
+          Fundada por madre e hijo, la firma une experiencia,
+          sensibilidad y compromiso para dar forma a espacios
+          que no solo se ven bien, sino que se viven con orgullo.
+
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- BLOQUE 2 -->
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-20 items-center">
+
+      <!-- TEXTO -->
+
+      <div class="md:order-1 order-2">
+
+        <p class="text-white/70 leading-[2] md:leading-[2.3] text-[18px] md:text-[22px] text-justify">
+
+          Desde el inicio entendimos que construir también es acompañar.
+          Por eso cada proyecto se desarrolla con escucha, precisión
+          y cuidado, desde la primera idea hasta la entrega final.
+
+          Hoy seguimos creciendo con la misma esencia que nos dio origen:
+          diseñar con honestidad, elevar la calidad en cada decisión
+          y crear lugares elegantes, duraderos y profundamente humanos.
+
+        </p>
+
+      </div>
+
+      <!-- DANIEL -->
+
+      <div class="group relative overflow-hidden md:order-2 order-1">
+
+        <img
+          src="assets/images/daniel.png"
+          alt="Daniel"
+          class="w-full h-[420px] md:h-[500px] object-cover grayscale transition duration-700 group-hover:scale-105 group-hover:grayscale-0"
+        >
+
+        <!-- OVERLAY -->
+
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+
+        <!-- INFO -->
+
+        <div class="absolute bottom-8 left-8">
+
+          <h3
+            class="text-3xl md:text-4xl text-white mb-2"
+            style="font-family:'Playfair Display', serif;"
+          >
+
+            Daniel
+
+          </h3>
+
+          <p class="text-white/60 tracking-[3px] uppercase text-sm">
+
+            Director creativo
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- PROYECTOS -->
+
+<section id="proyectos" class="py-24 md:py-32 px-6 bg-[#0F1720]">
+
+  <div class="max-w-7xl mx-auto">
+
+    <!-- TITULO -->
+
+    <h2 class="text-4xl md:text-5xl text-center uppercase tracking-[5px] mb-16 md:mb-20">
+
+      Proyectos
+
+    </h2>
+
+    <!-- GRID -->
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- ITEM 1 -->
+
+      <a
+        href="proyectos.html#casa-llano-grande"
+        class="relative group overflow-hidden cursor-pointer block"
+      >
+
+        <img
+          src="assets/images/casa_llano_grande.png"
+          class="w-full h-[420px] md:h-[500px] object-cover transition duration-[2000ms] group-hover:scale-105"
+        >
+
+        <!-- OVERLAY -->
+
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+
+        <!-- TEXTO -->
+
+        <div class="absolute bottom-6 left-6 md:bottom-10 md:left-10 z-20">
+
+          <h3
+            class="text-2xl md:text-3xl text-white mb-2"
+            style="font-family:'Playfair Display', serif;"
+          >
+
+            Casa Llano Grande
+
+          </h3>
+
+          <p class="text-white/70 text-xs md:text-sm tracking-[2px] md:tracking-[4px] uppercase">
+
+            Residencial
+
+          </p>
+
+        </div>
+
+      </a>
+
+      <!-- ITEM 2 -->
+
+      <a
+        href="proyectos.html#el-universal"
+        class="relative group overflow-hidden cursor-pointer block"
+      >
+
+        <img
+          src="assets/images/el_universal.png"
+          class="w-full h-[420px] md:h-[500px] object-cover transition duration-[2000ms] group-hover:scale-105"
+        >
+
+        <!-- OVERLAY -->
+
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+
+        <!-- TEXTO -->
+
+        <div class="absolute bottom-6 left-6 md:bottom-10 md:left-10 z-20">
+
+          <h3
+            class="text-2xl md:text-3xl text-white mb-2"
+            style="font-family:'Playfair Display', serif;"
+          >
+
+            El Universal
+
+          </h3>
+
+          <p class="text-white/70 text-xs md:text-sm tracking-[2px] md:tracking-[4px] uppercase">
+
+            Propiedad Horizontal
+
+          </p>
+
+        </div>
+
+      </a>
+
+      <!-- ITEM 3 -->
+
+      <a
+        href="proyectos.html#jardin-elizabeth"
+        class="relative group overflow-hidden cursor-pointer block"
+      >
+
+        <img
+          src="assets/images/jardin_elizabeth.png"
+          class="w-full h-[420px] md:h-[500px] object-cover transition duration-[2000ms] group-hover:scale-105"
+        >
+
+        <!-- OVERLAY -->
+
+        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+
+        <!-- TEXTO -->
+
+        <div class="absolute bottom-6 left-6 md:bottom-10 md:left-10 z-20">
+
+          <h3
+            class="text-2xl md:text-3xl text-white mb-2"
+            style="font-family:'Playfair Display', serif;"
+          >
+
+            Jardín Elizabeth
+
+          </h3>
+
+          <p class="text-white/70 text-xs md:text-sm tracking-[2px] md:tracking-[4px] uppercase">
+
+            Diseño Interiores
+
+          </p>
+
+        </div>
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- SERVICIOS -->
+
+<section id="servicios" class="py-32 px-6 bg-[#131A24]">
+
+  <div class="max-w-7xl mx-auto">
+
+    <h2 class="text-5xl text-center uppercase tracking-[5px] mb-20">
+      Servicios
+    </h2>
+
+    <!-- FILA SUPERIOR -->
+
+    <div class="grid md:grid-cols-4 gap-6 mb-6">
+
+      <!-- SERVICIO 1 -->
+
+      <a href="servicios.html#diseno-arquitectonico" class="block overflow-hidden border border-white/10 bg-black/20 group">
+
+        <div class="h-52 overflow-hidden">
+
+          <img
+            src="assets/images/arquitectura.png"
+            class="w-full h-full object-cover transition duration-[2000ms] group-hover:scale-105"
+          >
+
+        </div>
+
+        <div class="p-6 min-h-40 flex flex-col justify-end">
+
+          <h3 class="text-xl mb-3">
+            Diseño arquitectónico
+          </h3>
+
+          <p class="text-white/70 text-sm leading-relaxed">
+            Espacios exclusivos donde proporción, luz y materialidad se resuelven con intención.
+          </p>
+
+        </div>
+
+      </a>
+
+      <!-- SERVICIO 2 -->
+
+      <a href="servicios.html#visualizacion-3d" class="block overflow-hidden border border-white/10 bg-black/20 group">
+
+        <div class="h-52 overflow-hidden">
+
+          <img
+            src="assets/images/3d.png"
+            class="w-full h-full object-cover transition duration-[2000ms] group-hover:scale-105"
+          >
+
+        </div>
+
+        <div class="p-6 min-h-40 flex flex-col justify-end">
+
+          <h3 class="text-xl mb-3">
+            Visualización 3D
+          </h3>
+
+          <p class="text-white/70 text-sm leading-relaxed">
+            Imágenes de alto nivel para anticipar atmósferas, acabados y decisiones con claridad.
+          </p>
+
+        </div>
+
+      </a>
+
+      <!-- SERVICIO 3 -->
+
+      <a href="servicios.html#remodelacion" class="block overflow-hidden border border-white/10 bg-black/20 group">
+
+        <div class="h-52 overflow-hidden">
+
+          <img
+            src="assets/images/interiores.png"
+            class="w-full h-full object-cover transition duration-[2000ms] group-hover:scale-105"
+          >
+
+        </div>
+
+        <div class="p-6 min-h-40 flex flex-col justify-end">
+
+          <h3 class="text-xl mb-3">
+            Remodelación
+          </h3>
+
+          <p class="text-white/70 text-sm leading-relaxed">
+            Transformamos espacios existentes con elegancia, funcionalidad y una mirada precisa.
+          </p>
+
+        </div>
+
+      </a>
+
+      <!-- SERVICIO 4 -->
+
+      <a href="servicios.html#direccion-de-obra" class="block overflow-hidden border border-white/10 bg-black/20 group">
+
+        <div class="h-52 overflow-hidden">
+
+          <img
+            src="assets/images/planos.png"
+            class="w-full h-full object-cover transition duration-[2000ms] group-hover:scale-105"
+          >
+
+        </div>
+
+        <div class="p-6 min-h-40 flex flex-col justify-end">
+
+          <h3 class="text-xl mb-3">
+            Dirección de obra
+          </h3>
+
+          <p class="text-white/70 text-sm leading-relaxed">
+            Acompañamiento riguroso para que cada detalle conserve la intención del diseño.
+          </p>
+
+        </div>
+
+      </a>
+
+    </div>
+
+    <!-- FILA INFERIOR -->
+
+    <div class="grid md:grid-cols-3 gap-6 max-w-5xl mx-auto">
+
+      <!-- SERVICIO 5 -->
+
+      <a href="servicios.html#obra-civil" class="block overflow-hidden border border-white/10 bg-black/20 group">
+
+        <div class="h-52 overflow-hidden">
+
+          <img
+            src="assets/images/direccion.png"
+            class="w-full h-full object-cover transition duration-[2000ms] group-hover:scale-105"
+          >
+
+        </div>
+
+        <div class="p-6 min-h-40 flex flex-col justify-end">
+
+          <h3 class="text-xl mb-3">
+            obra civil
+          </h3>
+
+          <p class="text-white/70 text-sm leading-relaxed">
+Ejecutamos obra civil con solidez, precisión y altos estándares constructivos, pensando en proyectos seguros, duraderos y bien resueltos.          </p>
+
+        </div>
+
+      </a>
+
+      <!-- SERVICIO 6 -->
+
+      <a href="servicios.html#gestion-urbanistica" class="block overflow-hidden border border-white/10 bg-black/20 group">
+
+        <div class="h-52 overflow-hidden">
+
+          <img
+            src="assets/images/gestion.png"
+            class="w-full h-full object-cover transition duration-[2000ms] group-hover:scale-105"
+          >
+
+        </div>
+
+        <div class="p-6 min-h-40 flex flex-col justify-end">
+
+          <h3 class="text-xl mb-3">
+            Gestión Urbanística
+          </h3>
+
+          <p class="text-white/70 text-sm leading-relaxed">
+            Gestión técnica y normativa enfocada en planificación territorial y desarrollo urbano.
+          </p>
+
+        </div>
+
+      </a>
+
+      <!-- SERVICIO 7 -->
+
+      <a href="servicios.html#disenos-estructurales" class="block overflow-hidden border border-white/10 bg-black/20 group">
+
+        <div class="h-52 overflow-hidden">
+
+          <img
+            src="assets/images/estructuras.png"
+            class="w-full h-full object-cover transition duration-[2000ms] group-hover:scale-105"
+          >
+
+        </div>
+
+        <div class="p-6 min-h-40 flex flex-col justify-end">
+
+          <h3 class="text-xl mb-3">
+            Diseños Estructurales
+          </h3>
+
+          <p class="text-white/70 text-sm leading-relaxed">
+            Soluciones estructurales seguras, eficientes y contemporáneas adaptadas a cada proyecto.
+          </p>
+
+        </div>
+
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- HABLEMOS DE TU PROYECTO -->
+
+<section class="relative py-28 px-6 bg-[#08111D] overflow-hidden border-t border-white/10">
+
+  <!-- EFECTO DE LUZ -->
+
+  <div class="absolute inset-0 pointer-events-none opacity-20">
+
+    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-[#B59B7A] blur-[180px] rounded-full"></div>
+
+  </div>
+
+  <div class="relative max-w-4xl mx-auto text-center">
+
+    <!-- TEXTO PEQUEÑO -->
+
+    <p
+      class="text-[#B59B7A] uppercase tracking-[6px] text-sm mb-6"
+      style="font-family:'Inter', sans-serif;"
+    >
+
+      Atención cercana y personalizada
+
+    </p>
+
+    <!-- TITULO -->
+
+    <h2
+      class="text-white text-5xl md:text-7xl leading-tight mb-8"
+      style="font-family:'Playfair Display', serif;"
+    >
+
+      Hablemos de tu proyecto
+
+    </h2>
+
+    <!-- SUBTITULO -->
+
+    <p
+      class="text-white/75 text-xl md:text-2xl leading-relaxed mb-6"
+      style="font-family:'Inter', sans-serif;"
+    >
+
+      Cada proyecto comienza escuchando tu idea.
+
+    </p>
+
+    <!-- DESCRIPCION -->
+
+    <p
+      class="text-white/55 text-lg leading-relaxed max-w-2xl mx-auto mb-12"
+      style="font-family:'Inter', sans-serif;"
+    >
+
+      Te acompañamos desde la primera conversación hasta el último detalle,
+      creando espacios con carácter, precisión y una visión profundamente humana.
+
+    </p>
+
+    <!-- BOTON -->
+
+    <a
+      href="https://wa.me/573052707206"
+      target="_blank"
+      class="inline-flex items-center gap-4 border border-[#B59B7A]/40 px-10 py-5 text-white uppercase tracking-[4px] text-sm hover:bg-[#B59B7A] hover:text-black transition duration-500"
+      style="font-family:'Inter', sans-serif;"
+    >
+
+      <!-- ICONO -->
+
+      <svg xmlns="http://www.w3.org/2000/svg"
+           fill="currentColor"
+           viewBox="0 0 24 24"
+           class="w-5 h-5">
+
+        <path d="M20.52 3.48A11.79 11.79 0 0012.07 0C5.49 0 .15 5.34.15 11.92c0 2.1.55 4.15 1.6 5.96L0 24l6.31-1.65a11.92 11.92 0 005.76 1.47h.01c6.58 0 11.92-5.34 11.92-11.92a11.8 11.8 0 00-3.48-8.42z"/>
+
+      </svg>
+
+      Cuéntanos tu idea
+
+    </a>
+
+    <!-- MICRO FRASE -->
+
+    <p
+      class="text-white/35 text-sm tracking-[2px] mt-6 uppercase"
+      style="font-family:'Inter', sans-serif;"
+    >
+
+      Respuesta directa por WhatsApp
+
+    </p>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<!-- FOOTER -->
+
+<footer class="py-20 border-t border-white/10 text-center bg-[#09111D]">
+
+  <!-- LOGO -->
+
+  <div class="flex flex-col items-center mb-10">
+
+    <img
+      src="assets/images/logo-bird.png"
+      class="h-24 object-contain mb-4"
+      alt="ARQ722"
+    >
+
+    <h3
+      class="text-3xl tracking-[8px] text-white uppercase"
+      style="font-family:'Playfair Display', serif;"
+    >
+
+      ARQ722
+
+    </h3>
+
+  </div>
+
+ <!-- REDES -->
+
+<div class="flex justify-center flex-wrap gap-10 mb-10">
+
+  <!-- WHATSAPP -->
+
+  <a
+    href="https://wa.me/573052707206"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="flex items-center gap-3 text-white/60 hover:text-[#B59B7A] transition duration-500 uppercase tracking-[2px] text-sm"
+  >
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         fill="currentColor"
+         viewBox="0 0 24 24"
+         class="w-6 h-6">
+
+      <path d="M20.52 3.48A11.79 11.79 0 0012.07 0C5.49 0 .15 5.34.15 11.92c0 2.1.55 4.15 1.6 5.96L0 24l6.31-1.65a11.92 11.92 0 005.76 1.47h.01c6.58 0 11.92-5.34 11.92-11.92a11.8 11.8 0 00-3.48-8.42z"/>
+
+    </svg>
+
+    WhatsApp
+
+  </a>
+
+  <!-- FACEBOOK -->
+
+  <a
+    href="https://www.facebook.com/arq722/"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="flex items-center gap-3 text-white/60 hover:text-[#B59B7A] transition duration-500 uppercase tracking-[2px] text-sm"
+  >
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         fill="currentColor"
+         viewBox="0 0 24 24"
+         class="w-6 h-6">
+
+      <path d="M22 12A10 10 0 1010.44 21.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.5-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.25c-1.24 0-1.63.77-1.63 1.56V12h2.77l-.44 2.89h-2.33v6.99A10 10 0 0022 12"/>
+
+    </svg>
+
+    Facebook
+
+  </a>
+
+  <!-- INSTAGRAM -->
+
+  <a
+    href="https://www.instagram.com/arq722.arquitectura/"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="flex items-center gap-3 text-white/60 hover:text-[#B59B7A] transition duration-500 uppercase tracking-[2px] text-sm"
+  >
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         fill="currentColor"
+         viewBox="0 0 24 24"
+         class="w-6 h-6">
+
+      <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 5.5A4.5 4.5 0 1112 16.5 4.5 4.5 0 0112 7.5zm6-.75a1.25 1.25 0 11-2.5 0 1.25 1.25 0 012.5 0z"/>
+
+    </svg>
+
+    Instagram
+
+  </a>
+
+  <!-- TIKTOK -->
+
+  <a
+    href="https://www.tiktok.com/@arq722.arquitectura"
+    target="_blank"
+    rel="noopener noreferrer"
+    class="flex items-center gap-3 text-white/60 hover:text-[#B59B7A] transition duration-500 uppercase tracking-[2px] text-sm"
+  >
+
+    <svg xmlns="http://www.w3.org/2000/svg"
+         fill="currentColor"
+         viewBox="0 0 24 24"
+         class="w-6 h-6">
+
+      <path d="M19.59 6.69A4.83 4.83 0 0116 5.26V15a5 5 0 11-5-5c.34 0 .67.03 1 .1v2.06a3 3 0 103 2.84V0h2a4.83 4.83 0 004.59 4.69v2z"/>
+
+    </svg>
+
+    TikTok
+
+  </a>
+
+</div>
+
+<!-- COPYRIGHT -->
+
+<p class="text-white/30 tracking-[3px] text-sm uppercase mb-3">
+
+  © 2026 ARQ722 — Arquitectura & Diseño
+
+</p>
+
+<!-- DJLNX -->
+
+<p class="text-white/20 tracking-[3px] text-xs uppercase">
+
+  Developed by
+
+  <span class="text-[#B59B7A]">
+
+    DJLNX Studio
+
+  </span>
+
+</p>
+
+</footer>
+
+<!-- SCRIPT -->
+
+<script>
+
+  const slides = document.querySelectorAll('.slide');
+
+  let index = 0;
+
+  setInterval(() => {
+
+    slides[index].classList.remove('active');
+
+    index = (index + 1) % slides.length;
+
+    slides[index].classList.add('active');
+
+  }, 5000);
+
+</script>
+<script>
+
+  const menuBtn = document.getElementById('menuBtn');
+  const mobileMenu = document.getElementById('mobileMenu');
+
+  menuBtn.addEventListener('click', () => {
+
+    mobileMenu.classList.toggle('hidden');
+
+  });
+
+</script>
+
+
+</body>
+</html>
